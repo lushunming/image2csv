@@ -35,6 +35,6 @@ GitHub 上的模型与运行时下载默认自动加速：从 `https://git.hiwik
 ## 跨平台打包
 
 `cargo build --release` 生成单文件可执行程序（Windows `target/release/image2csv.exe`，macOS/Linux `target/release/image2csv`）。
-仓库附带 `.github/workflows/release.yml`，在 Windows / Linux 两个 runner 上构建并上传对应平台压缩包（macOS 可本地 `cargo build --release` 构建）。
+仓库附带 `.github/workflows/release.yml`，在 Windows / Linux 两个 runner 上构建压缩包；推送 `v*` tag 时会自动创建/更新 GitHub Release 并附加各平台压缩包（macOS 可本地 `cargo build --release` 构建）。
 
 注意：默认关闭提取器的 CUDA/MIGraphX/ROCm GPU 特性，使用 CPU 推理，因此打包产物无需用户安装 CUDA 等 GPU 运行时。
