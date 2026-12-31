@@ -1,6 +1,14 @@
 # image2csv
 
-基于 [GPUI](https://gpui.rs/) 与 [pdf-to-csv-table-extractor-rust](https://github.com/vitali84/pdf-to-csv-table-extractor-rust) 的本地桌面客户端：选择或粘贴图片 → 左侧预览 → 点击「开始转换」导出 CSV 或 Excel (.xlsx)。
+image2csv 是一个本地桌面客户端：**可以提取图片中的表格，直接转换为 Excel (.xlsx) 或 CSV 格式**。选择图片或粘贴剪贴板图片，左侧即时预览，图片加载完成后点击「开始转换」即可导出，全程在本地完成。
+
+界面基于 [GPUI](https://gpui.rs/) 构建。
+
+## 项目来源与致谢
+
+本项目**基于 [pdf-to-csv-table-extractor-rust](https://github.com/vitali84/pdf-to-csv-table-extractor-rust)**（crate `pdf-to-csv-table-extractor`）构建，图片中表格的检测、OCR 识别与 CSV 序列化等核心能力均由该项目提供。在此向作者 **Vitali Mogilevsky (vitali84)** 及所有贡献者表示诚挚感谢，感谢其以 MIT 许可开源这一优秀工作。
+
+`vendor/` 内的本地副本仅做了少量兼容性与下载镜像加速适配，未改变其识别逻辑；同时感谢 [GPUI](https://gpui.rs/) 提供跨平台 UI 框架。
 
 ## 运行
 
