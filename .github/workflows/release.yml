@@ -14,9 +14,6 @@ jobs:
           - os: windows-latest
             artifact: image2csv-windows-x86_64
             bin: image2csv.exe
-          - os: macos-latest
-            artifact: image2csv-macos-arm64
-            bin: image2csv
           - os: ubuntu-latest
             artifact: image2csv-linux-x86_64
             bin: image2csv
