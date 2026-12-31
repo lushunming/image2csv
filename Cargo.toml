@@ -1,0 +1,21 @@
+[package]
+name = "image2csv"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
+image = { version = "0.25.1", default-features = false, features = ["png", "jpeg", "webp", "tiff", "bmp"] }
+jiff = "0.2"
+pdf-to-csv-table-extractor = { version = "=0.2.1", default-features = false }
+rust_xlsxwriter = "0.79"
+
+[patch.crates-io]
+# GPUI 0.3 uses str::trim_prefix and std::mem::DropGuard, which are unstable in Rust < 1.101.
+# Minimal local patches keep stable 1.95+ builds working on every platform.
+gpui = { path = "vendor/gpui" }
+gpui-macros = { path = "vendor/gpui-macros" }
+# Auto-pick the first responding ghproxy mirror for GitHub model/runtime downloads.
+pdf-to-csv-table-extractor = { path = "vendor/pdf-to-csv-table-extractor" }
